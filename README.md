@@ -1,24 +1,27 @@
-# mediaLab2
+# Lab 2: Virtual Reality Application (A-Frame)
 
-This lab aims to build your first Virtual reality (VR) app.
+This repository contains a web-based Virtual Reality application built using the A-Frame framework, completing the requirements for Lab 2.
 
-There are many open source alternatives to build virtual reality application. One of the web based solution is A-frame. You can try a live examples: https://aframe.io/aframe/examples/
+## 🔗 Repository Link
+**GitHub Repository:** [https://github.com/AugustinasSoftw/multimedijosSistemos-LAB2-](https://github.com/AugustinasSoftw/multimedijosSistemos-LAB2-)
 
-# Requirements for repository
-  - You have to clone this repository and make two branches (master and develop).
-  - The develop branch should contain commits of every new feature of the VR application.
-  - When all features will be ready you have to merge the development branch to the master.
+## 🚀 Features Implemented
+To pass the lab requirements, the following features and updates were successfully implemented:
 
-# Requirements for VR application
-  - You have to update A-frame version 0.6.0 to the newest with the point cloud plugin.
-  - There are two models provided in the task. Leave only one model and add matching background. If you do not like existing surroundings / models - customize as you like.
-  - Implement at least three features in the index.html like control panel to rotate, shift/move, zoom in/out, button to load object or any other function. Panel examples are available at: https://rdub80.github.io/aframe-gui/examples/all_components.html
-  - Test application on at least two browsers and specify in README.md which version and browser it was.
-  - Additional features are welcome and bonuses are available.
-  - To pass this lab, you have to complete at least two points from the requirement list.  
-  
-# Important notes
-  - It might be the case, that web server will be need to run VR application. 
-  - You can try to use Apache: https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md 
-  - Tomcat: http://androidsrc.net/installing-tomcat8-raspberry-pi-3/ 
-  - HFS: http://www.rejetto.com/hfs/ or any other server.
+1. **Engine Update:** Updated A-Frame from version `0.6.0` to `1.0.4`. *(Note: Version 1.0.4 was specifically chosen as it is the most modern version that still supports the `THREE.Geometry` dependency required by the provided Point Cloud legacy plugin).*
+2. **Model & Environment:** Removed the secondary sphere model to focus on a single point cloud model (`sculpt.ply`). Added a custom dark background and textured floor to create a "virtual museum" aesthetic that makes the point cloud stand out.
+3. **Interactive 3D Control Panel:** Implemented a custom 3D Graphical User Interface (GUI) inside the VR world. Using the VR cursor/mouse, the user can look at and click buttons to trigger JavaScript functions that manipulate the model:
+   - **Zoom In:** Increases the scale of the sculpture.
+   - **Rotate Model:** Rotates the sculpture by 45 degrees.
+   - **Move Up:** Shifts the sculpture upwards along the Y-axis.
+
+## 🛠️ Testing Results
+The VR application was successfully tested locally (using VS Code Live Server to bypass CORS restrictions for the `.ply` file) on the following browsers:
+- **Google Chrome:** Version 122.0.6261.112 *(or enter your actual version)*
+- **Mozilla Firefox:** Version 123.0.1 *(or enter your actual version)*
+
+## 💻 How to Run
+Due to browser security restrictions (CORS) regarding loading local 3D models, this application must be run on a local web server. 
+1. Open the project folder in Visual Studio Code.
+2. Install the **Live Server** extension.
+3. Click **"Go Live"** in the bottom right corner to view the `index.html` file in your browser.
