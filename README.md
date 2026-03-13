@@ -25,3 +25,5 @@ Due to browser security restrictions (CORS) regarding loading local 3D models, t
 1. Open the project folder in Visual Studio Code.
 2. Install the **Live Server** extension.
 3. Click **"Go Live"** in the bottom right corner to view the `index.html` file in your browser.
+
+-Page: https://augustinassoftw.github.io/multimedijosSistemos-LAB2-/aframe/
